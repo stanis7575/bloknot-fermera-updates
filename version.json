@@ -1,5 +1,6 @@
 {
-  "version": "1.0.0",
-  "download_url": "",
-  "changelog": "Первый релиз программы."
+  "version": "1.0.1",
+  "download_url": "https://github.com/stanis7575/bloknot-fermera-updates/releases/download/v1.0.1/Bloknot_Fermera_Setup_v1.0.0.exe",
+  "sha256": "5514E0B42ABC1FBD3643F45099E6D5D2A4E07FF97CD8AF334864308EDEA22534",
+  "changelog": "• Тестовое обновление\n• Проверка сохранения базы данных"
 }
